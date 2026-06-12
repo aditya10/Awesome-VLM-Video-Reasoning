@@ -49,6 +49,7 @@ Most Video-LLMs can understand video scenes and caption them with some accuracy.
 | [**STAR: A Benchmark for Situated Reasoning in Real-World Videos**](https://bobbywu.com/STAR/) | NeurIPS 2021 | [Website](https://bobbywu.com/STAR/) |
 | [**Oops! Predicting Unintentional Action in Video**](https://oops.cs.columbia.edu) | CVPR 2020 | [Website](https://oops.cs.columbia.edu)) |
 | [**Where Does It Exist: Spatio-Temporal Video Grounding for Multi-Form Sentences**](https://arxiv.org/abs/2001.06891) | CVPR 2020 | [Code](https://github.com/Guaranteer/VidSTG-Dataset) |
+| [**GameplayQA: A Benchmarking Framework for Decision-Dense POV-Synced Multi-Video Understanding of 3D Virtual Agents**](https://hats-ict.github.io/gameplayqa/) | ACL 2026 | [Website](https://hats-ict.github.io/gameplayqa/), [arXiv](https://arxiv.org/abs/2603.24329), [Code](https://github.com/HATS-ICT/GameplayQA), [Data](https://huggingface.co/datasets/wangyz1999/GameplayQA) |
  [**MVBench: A Comprehensive Multi-modal Video Understanding Benchmark**](https://arxiv.org/abs/2311.17005) | arXiv 2023 | [Code](https://github.com/OpenGVLab/Ask-Anything) |
  | [**TVQA: Localized, Compositional Video Question Answering**](https://arxiv.org/abs/1809.01696) | EMNLP 2018 | [Website](https://tvqa.cs.unc.edu/) |
 | [**Perception Test: A Diagnostic Benchmark for Multimodal Video Models**](https://arxiv.org/abs/2305.13786) | NeurIPS 2023 | [Code](https://github.com/google-deepmind/perception_test) |
