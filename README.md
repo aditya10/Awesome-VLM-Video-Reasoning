@@ -56,6 +56,7 @@ Most Video-LLMs can understand video scenes and caption them with some accuracy.
 | [**Video-MME: The First-Ever Comprehensive Evaluation Benchmark of Multi-modal LLMs in Video Analysis**](https://arxiv.org/abs/2405.21075) | arXiv 2024 | [Code](https://github.com/BradyFU/Video-MME) |
 | [**VideoHallucer: Evaluating Intrinsic and Extrinsic Hallucinations in Large Video-Language Models**](https://arxiv.org/abs/2406.16338) | arXiv 2024 | [Code](https://github.com/patrick-tssn/VideoHallucer) |
 | [**TGIF-QA: Toward Spatio-Temporal Reasoning in Visual Question Answering**](https://arxiv.org/abs/1704.04497) | CVPR 2017 | [Code](https://github.com/YunseokJANG/tgif-qa) |
+| [**Interactive Visual Gym: Evaluating Visual Assistants with Simulated Human Users in Interactive Worlds**](https://arxiv.org/abs/2611.08286) | ICLR 2027 | [Code](https://github.com/SalesforceAIResearch/Interactive-Visual-Gym) |
 
 
 
